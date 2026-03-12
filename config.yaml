@@ -114,7 +114,7 @@ params:
   hero:
     enable: true
     intro: "Hi, my name is"
-    title: "Pythagoras of Samos."
+    title: "Abdul Shabeer"
     subtitle: ""
     content: ""
     image: images/Pythagoras.jpeg
@@ -149,9 +149,7 @@ params:
     title: "About Me"
     # image: "/images/Pythagoras.jpeg"
     content: |-
-        In dolor dolor, eleifend at leo a, viverra convallis risus. Aliquam eu leo
-        diam. Vivamus at urna dignissim, venenatis dolor ut, laoreet elit.
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+        I am a fourth year PhD student at the University of Iowa working under the supervision of Dr Mohammad Farajzadeh Tehrani. My research area is Symplectic Topology. In particular, I am looking at Stein fillings of a particular class of contact 5-manifolds called Booth-Wang Bundles.
     skills:
       enable: true
       title: "Here are some of my research interests:"
